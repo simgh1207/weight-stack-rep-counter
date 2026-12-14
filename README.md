@@ -4,7 +4,7 @@
 
 > Rep counter for a gym weight stack on a Basys 3 (Artix-7) FPGA. The ADXL345 Z-axis acceleration is double-integrated in fixed-point RTL with zero-velocity updates (ZUPT), and a state machine counts one rep per lift-and-return. Tuned over five versions with real sensor logs from a custom UART logger.
 
-기초전자회로실험2 팀 프로젝트 · 2026.11 · Verilog · Vivado · Python
+기초전자회로실험2 팀 프로젝트 · 2026.09–2026.11 · Verilog · Vivado · Python
 
 <!-- 시연 영상: 10초 영상을 찍은 뒤 아래 줄의 주석을 풀고 링크를 넣으세요
 [![시연 영상](figures/demo_thumbnail.jpg)](https://youtu.be/영상주소)
@@ -59,7 +59,7 @@ flowchart LR
 
 ## 내 역할
 
-- **[이름]**: 카운터 알고리즘(`weight_stack_counter`, v1–v5) 설계와 Verilog 구현, 타이밍 제약, UART 로거와 PC 분석 도구 제작, 실측 기반 검증, 발표에서 이중 적분 파트 설명
+- **GyuHwan Sim**: 카운터 알고리즘(`weight_stack_counter`, v1–v5) 설계와 Verilog 구현, 타이밍 제약, UART 로거와 PC 분석 도구 제작, 실측 기반 검증, 발표에서 이중 적분 파트 설명
 - **팀**: SPI 리더·필터·7세그먼트 원본 모듈(`rtl/fpga_teset.v`), ESP32 무선 전송·학습형 카운터로 확장한 최종 버전(이 저장소에는 포함하지 않음)
 
 ### 가장 어려웠던 문제: 꼭대기 오카운트
