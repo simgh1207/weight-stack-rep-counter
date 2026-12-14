@@ -1,0 +1,23 @@
+Time resolution is 1 ps
+==== weight stack counter verification ====
+  scenario 0 : count = 10  (실제 반복 10)  OK
+  scenario 1 : count = 10  (실제 반복 10)  OK
+  scenario 2 : count = 10  (실제 반복 10)  OK
+  scenario 3 : count = 2  (실제 반복 10)  << 실제와 다름
+  scenario 4 : count = 10  (실제 반복 10)  OK
+  scenario 5 : count = 20  (실제 반복 20)  OK
+  scenario 6 : count = 10  (실제 반복 10)  OK
+  scenario 7 : count = 0  (실제 반복 0)  OK
+  scenario 8 : count = 5  (실제 반복 5)  OK
+  scenario 9 : count = 0  (실제 반복 0)  OK
+  scenario 10 : count = 8  (실제 반복 8)  OK
+  scenario 11 : count = 0  (실제 반복 8)  << 실제와 다름
+  scenario 12 : count = 1  (실제 반복 8)  << 실제와 다름
+  scenario 13 : count = 3  (실제 반복 6)  << 실제와 다름
+  scenario 14 : count = 6  (실제 반복 6)  OK
+  scenario 15 : count = 12  (실제 반복 12)  OK
+==============================================================
+SUMMARY samples=69187 scenarios=16 model_mismatch=0 scenarios_matching_truth=12/16
+PASS: RTL matches the reference model on every sample.
+==============================================================
+$finish called at time : 9686980 ns : File "sim/tb_weight_stack.sv" Line 87
